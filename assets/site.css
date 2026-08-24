@@ -622,6 +622,96 @@ footer {
     font-size: 11px
 }
 
+/* Floating Social Buttons */
+.float-social {
+    position: fixed;
+    right: 22px;
+
+    width: 56px;
+    height: 56px;
+
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    margin: 0;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+
+    text-decoration: none;
+}
+
+.float-social img {
+    width: 48px;
+    height: 48px;
+
+    display: block;
+    object-fit: contain;
+
+    background: transparent;
+
+    transition: transform 0.25s ease;
+}
+
+.float-social:hover img {
+    transform: scale(1.12);
+}
+
+/* Positions */
+.float-call {
+    bottom: 220px;
+}
+
+.float-wa {
+    bottom: 154px;
+}
+
+.float-instagram {
+    bottom: 88px;
+}
+
+.float-facebook {
+    bottom: 22px;
+}
+
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .float-social {
+        right: 15px;
+        width: 52px;
+        height: 52px;
+    }
+
+    .float-social img {
+        width: 44px;
+        height: 44px;
+    }
+
+    .float-call {
+        bottom: 198px;
+    }
+
+    .float-wa {
+        bottom: 137px;
+    }
+
+    .float-instagram {
+        bottom: 76px;
+    }
+
+    .float-facebook {
+        bottom: 15px;
+    }
+}
+
+/* 
 .float-wa {
     position: fixed;
     right: 23px;
@@ -641,9 +731,65 @@ footer {
     transition: .25s
 }
 
+
+
 .float-wa:hover {
     transform: translateY(-3px)
 }
+
+
+.float-wa {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+
+    width: 56px;
+    height: 56px;
+
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+
+    padding: 0;
+}
+
+.float-wa img {
+    width: 48px;
+    height: 48px;
+
+    display: block;
+    object-fit: contain;
+
+    background: transparent;
+
+    transition: transform 0.2s ease;
+}
+
+.float-wa:hover img {
+    transform: scale(1.12);
+}
+
+@media (max-width: 600px) {
+    .float-wa {
+        right: 15px;
+        bottom: 15px;
+        width: 52px;
+        height: 52px;
+    }
+
+    .float-wa img {
+        width: 44px;
+        height: 44px;
+    }
+} */
+
+
 
 .modal {
     position: fixed;
@@ -683,6 +829,29 @@ footer {
 @media(max-width:850px) {
     .nav {
         display: none
+    }
+
+    .nav.open {
+        display: flex;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 0;
+        padding: 12px 6vw 18px;
+        background: rgba(17, 17, 15, .98);
+        border-top: 1px solid rgba(255, 255, 255, .12)
+    }
+
+    .nav.open a {
+        padding: 12px 0
+    }
+
+    .nav.open .outline {
+        padding: 11px 16px;
+        margin-top: 6px;
+        text-align: center
     }
 
     .menu {
@@ -788,6 +957,6 @@ footer {
     }
 
     .float-wa {
-        bottom: 73px
+        bottom: 137px
     }
 }
